@@ -1,0 +1,103 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "CL",
+  "name": "Chile"
+ },
+ "at": "2026-12-05T09:44:21Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 130596,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 11000,
+   "bytes": 899723
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 11025,
+   "bytes": 899741
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 11060,
+   "bytes": 899784
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 10922,
+   "bytes": 899751
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 11005,
+   "bytes": 899731
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 10989,
+   "bytes": 899795
+  },
+  {
+   "file": "places/part-0007.json",
+   "count": 11156,
+   "bytes": 899792
+  },
+  {
+   "file": "places/part-0008.json",
+   "count": 11507,
+   "bytes": 899754
+  },
+  {
+   "file": "places/part-0009.json",
+   "count": 11552,
+   "bytes": 899734
+  },
+  {
+   "file": "places/part-0010.json",
+   "count": 11270,
+   "bytes": 899729
+  },
+  {
+   "file": "places/part-0011.json",
+   "count": 11011,
+   "bytes": 899782
+  },
+  {
+   "file": "places/part-0012.json",
+   "count": 8099,
+   "bytes": 646887
+  }
+ ],
+ "bytes": 10544203,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 29132,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 11772,
+    "bytes": 899769
+   },
+   {
+    "file": "cities/part-0002.json",
+    "count": 11574,
+    "bytes": 899727
+   },
+   {
+    "file": "cities/part-0003.json",
+    "count": 5786,
+    "bytes": 433129
+   }
+  ],
+  "bytes": 2232625,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-cl",
+ "repositoryOf": 1,
+ "repositoryIndex": 1
+}
